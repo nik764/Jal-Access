@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+:root { --background:#f5f9fc; --foreground:#16352d; }
+body { margin:0; background:var(--background); color:var(--foreground); font-family:Arial,Helvetica,sans-serif; }
+button,a,input,select,textarea { -webkit-tap-highlight-color:transparent; }
+.demo-login { background: radial-gradient(ellipse at 12% 12%,rgba(94,234,170,.28),transparent 38%),radial-gradient(ellipse at 88% 86%,rgba(56,189,248,.2),transparent 34%),linear-gradient(135deg,#063b33 0%,#08765b 48%,#0d554b 100%); }
